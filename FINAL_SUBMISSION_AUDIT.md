@@ -62,6 +62,19 @@ Curated from the original PMI archive's `.CLAUDE` folder; full classification in
 | Checks | secret scan: no matches; personal-path scan: no matches; no reference to the old private branch or to a missing manifest outside the audit table; Markdown link check: 0 broken; every skill directory has a `SKILL.md` |
 | Tests | No application tests exist or were run. The framework is documentation and agent definitions only |
 
+## Intelligence Observatory visuals (added on branch `chloe/observatory-visuals`)
+Authorized by Ahmed Belahcen on 16 December 2026 for six named visual assets only (record kept internally). Source package SHA-256 and manifest entries were verified locally; only the six images were extracted.
+
+| Item | Result |
+|---|---|
+| Added | six WebP images in `docs/images/observatory/`, `docs/observatory/GALLERY.md`, a README section, rights and notices entries |
+| Not copied | source code, build files, models, data, video, test logs, rights matrix, manifest or any other package file |
+| Visual boundary check | all six inspected: no fitted parameters, predictions, dataset rows, Cambridge numerical results, protected Jury Edition content, personal paths, third-party imagery or private notices |
+| Conversion | WebP quality 88, max width 1600, aspect ratio kept, no crop; each file 83–147 KB |
+| Checks | secret and personal-path scan: no matches; Markdown link check: 0 broken; every image has alt text |
+| Tests | none run. The Observatory's own verification (reported by its author) was not reproduced here |
+
+
 ## Included files
 | File | Bytes |
 |---|---|
@@ -93,9 +106,9 @@ Curated from the original PMI archive's `.CLAUDE` folder; full classification in
 | `CITATION.cff` | 927 |
 | `CLAUDE.md` | 1637 |
 | `CONTRIBUTING.md` | 2045 |
-| `FINAL_SUBMISSION_AUDIT.md` | 7469 |
-| `README.md` | 13968 |
-| `RIGHTS.md` | 1184 |
+| `FINAL_SUBMISSION_AUDIT.md` | 9986 |
+| `README.md` | 15051 |
+| `RIGHTS.md` | 1912 |
 | `SPEC/ACCEPTANCE CRITERIA/ACCEPTANCE_CRITERIA.md` | 9610 |
 | `SPEC/CONSTITUTION/mission.md` | 3413 |
 | `SPEC/CONSTITUTION/roadmap.md` | 4206 |
@@ -134,18 +147,25 @@ Curated from the original PMI archive's `.CLAUDE` folder; full classification in
 | `docs/PROJECT_OVERVIEW.md` | 20303 |
 | `docs/README.md` | 1582 |
 | `docs/claude/CLAUDE_FRAMEWORK_AUDIT.md` | 14306 |
+| `docs/images/observatory/01-living-architecture.webp` | 102232 |
+| `docs/images/observatory/04-living-graph.webp` | 82854 |
+| `docs/images/observatory/06-computational-city.webp` | 115284 |
+| `docs/images/observatory/07-where-is-ai.webp` | 118190 |
+| `docs/images/observatory/observatory-poster.webp` | 115202 |
+| `docs/images/observatory/submission-edition-contact-sheet.webp` | 146738 |
 | `docs/images/pmi-computational-workflow.webp` | 214156 |
 | `docs/images/pmi-research-positioning.webp` | 183060 |
 | `docs/integration/AHMED_INTEGRATION_REQUIREMENTS.md` | 2587 |
 | `docs/integration/NANDINI_INTEGRATION_REQUIREMENTS.md` | 3429 |
 | `docs/media/README.md` | 1053 |
+| `docs/observatory/GALLERY.md` | 4277 |
 | `examples/multistorey/README.md` | 1591 |
 | `pmi_core/README.md` | 324 |
 | `release/INTEGRATION_STATUS.md` | 1551 |
 | `release/KNOWN_LIMITATIONS.md` | 1130 |
 | `release/RELEASE_NOTES.md` | 970 |
-| `release/SHA256SUMS.txt` | 6184 |
-| `release/THIRD_PARTY_NOTICES.md` | 693 |
+| `release/SHA256SUMS.txt` | 8717 |
+| `release/THIRD_PARTY_NOTICES.md` | 1183 |
 | `release/VALIDATION_SUMMARY.md` | 1447 |
 | `scripts/README.md` | 312 |
 | `tests/README.md` | 297 |

@@ -44,6 +44,20 @@ The methodology moved from an AI-first ambition (predict duration and cost) to a
 ### Project film
 A cleaned project-film export is **awaiting integration**. No video is stored in this repository. See [docs/media](docs/media/README.md) for the status and the scope note that will accompany it.
 
+## Intelligence Observatory
+
+<p align="center">
+  <img src="docs/images/observatory/observatory-poster.webp" alt="Intelligence Observatory poster: a schematic row of PMI components colour-coded as learned, deterministic or human" width="900">
+</p>
+
+The Intelligence Observatory, developed by Ahmed Belahcen, translates PMI’s research into a seven-chapter visual environment. This public gallery uses the protected-content-free Submission Edition and distinguishes learned models, deterministic computation and human decisions without publishing protected numerical artifacts.
+
+[Explore the Intelligence Observatory visual gallery](docs/observatory/GALLERY.md)
+
+| Living Architecture | Where Is AI? |
+|---|---|
+| <img src="docs/images/observatory/01-living-architecture.webp" alt="Observatory Living Architecture chapter: the research question beside a procedural wireframe building" width="100%"> | <img src="docs/images/observatory/07-where-is-ai.webp" alt="Observatory Where Is AI chapter: learned, deterministic and human components of PMI shown schematically" width="100%"> |
+
 ## 7. The six intelligence areas
 | Area | Role | Reported state |
 |---|---|---|
