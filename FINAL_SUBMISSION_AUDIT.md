@@ -44,22 +44,57 @@ Edits made to copied documents: one personal local path replaced by a generic st
 5. Official submission deadline (listed as awaiting Chloe's confirmation in the source readiness notes).
 
 ## Copied
-Curated documentation from the source repository: specifications, problem and data brief, technical documentation, prototype documentation, Lean Canvas (PDF kept as found), final-presentation evidence documents, blog draft, project overview, Multistorey example README, release documents, AGENTS.md and CONTRIBUTING.md, plus the two README images.
+Curated documentation from the source repository: specifications, problem and data brief, technical documentation, prototype documentation, Lean Canvas (PDF kept as found), final-presentation evidence documents, blog draft, project overview, Multistorey example README, release documents, AGENTS.md and CONTRIBUTING.md, plus the two README images (AGENTS.md was later rewritten for the collaborative repository).
 
 ## Excluded
 Private hooks and settings, proposed-agent folders, internal provenance and exposure records, contributor messages and handovers, earlier presentation drafts, presentation and study-pack documents, old decks and videos including the raw 154 MB screen recording, screenshot archives, duplicate diagram exports and branding sources, all datasets and raw data, model weights, output dumps, the full research archive, the operational status report, the course syllabus PDF, archives, backups, caches and logs.
 
+## Claude development framework (added on branch `chloe/claude-framework`)
+Curated from the original PMI archive's `.CLAUDE` folder; full classification in [docs/claude/CLAUDE_FRAMEWORK_AUDIT.md](docs/claude/CLAUDE_FRAMEWORK_AUDIT.md).
+
+| Item | Result |
+|---|---|
+| Agents ported | 7, in `.claude/agents/`, revised for the collaborative workflow |
+| Skills ported | 14 `pmi-*` skills in `.claude/skills/`, all marked documentation-only except where the text states a rule that needs no code |
+| Scripts copied | **None.** None was tested. The original scripts depend on the old archive's manifest, guard and 83-test baseline |
+| Excluded | local settings, proposed permissions, old hooks, verifier allowlists, integrity manifests, Playwright skills, credentials, personal paths |
+| New root files | `CLAUDE.md`; `AGENTS.md` rewritten for the collaborative repository; `.gitignore` now tracks only reviewed framework files |
+| Checks | secret scan: no matches; personal-path scan: no matches; no reference to the old private branch or to a missing manifest outside the audit table; Markdown link check: 0 broken; every skill directory has a `SKILL.md` |
+| Tests | No application tests exist or were run. The framework is documentation and agent definitions only |
+
 ## Included files
 | File | Bytes |
 |---|---|
+| `.claude/agents/pmi-ai-decision-science-specialist.md` | 2234 |
+| `.claude/agents/pmi-bim-speckle-specialist.md` | 1932 |
+| `.claude/agents/pmi-construction-planning-specialist.md` | 2218 |
+| `.claude/agents/pmi-data-backend-engineer.md` | 1771 |
+| `.claude/agents/pmi-frontend-engineer.md` | 1535 |
+| `.claude/agents/pmi-independent-verifier.md` | 3116 |
+| `.claude/agents/pmi-research-specialist.md` | 2094 |
+| `.claude/skills/pmi-ai-decision-science/SKILL.md` | 2751 |
+| `.claude/skills/pmi-autonomous-workflow/SKILL.md` | 2314 |
+| `.claude/skills/pmi-change-impact/SKILL.md` | 2038 |
+| `.claude/skills/pmi-commit-procedure/SKILL.md` | 2247 |
+| `.claude/skills/pmi-construction-planning/SKILL.md` | 2499 |
+| `.claude/skills/pmi-cost-resources/SKILL.md` | 2489 |
+| `.claude/skills/pmi-data-engineering/SKILL.md` | 2283 |
+| `.claude/skills/pmi-frontend-visualization/SKILL.md` | 1943 |
+| `.claude/skills/pmi-ifc-speckle/SKILL.md` | 2654 |
+| `.claude/skills/pmi-production-readiness/SKILL.md` | 2382 |
+| `.claude/skills/pmi-project-context/SKILL.md` | 3407 |
+| `.claude/skills/pmi-provenance-check/SKILL.md` | 1971 |
+| `.claude/skills/pmi-regression-runner/SKILL.md` | 1913 |
+| `.claude/skills/pmi-research-methodology/SKILL.md` | 2804 |
 | `.env.example` | 367 |
 | `.gitattributes` | 86 |
-| `.gitignore` | 1370 |
-| `AGENTS.md` | 2066 |
+| `.gitignore` | 1998 |
+| `AGENTS.md` | 3105 |
 | `CITATION.cff` | 927 |
-| `CONTRIBUTING.md` | 1522 |
-| `FINAL_SUBMISSION_AUDIT.md` | 7266 |
-| `README.md` | 12478 |
+| `CLAUDE.md` | 1637 |
+| `CONTRIBUTING.md` | 2045 |
+| `FINAL_SUBMISSION_AUDIT.md` | 7469 |
+| `README.md` | 13968 |
 | `RIGHTS.md` | 1184 |
 | `SPEC/ACCEPTANCE CRITERIA/ACCEPTANCE_CRITERIA.md` | 9610 |
 | `SPEC/CONSTITUTION/mission.md` | 3413 |
@@ -98,6 +133,7 @@ Private hooks and settings, proposed-agent folders, internal provenance and expo
 | `docs/BLOG_POST/BLOG_POST_DRAFT.md` | 2675 |
 | `docs/PROJECT_OVERVIEW.md` | 20303 |
 | `docs/README.md` | 1582 |
+| `docs/claude/CLAUDE_FRAMEWORK_AUDIT.md` | 14306 |
 | `docs/images/pmi-computational-workflow.webp` | 214156 |
 | `docs/images/pmi-research-positioning.webp` | 183060 |
 | `docs/integration/AHMED_INTEGRATION_REQUIREMENTS.md` | 2587 |
@@ -108,10 +144,8 @@ Private hooks and settings, proposed-agent folders, internal provenance and expo
 | `release/INTEGRATION_STATUS.md` | 1551 |
 | `release/KNOWN_LIMITATIONS.md` | 1130 |
 | `release/RELEASE_NOTES.md` | 970 |
+| `release/SHA256SUMS.txt` | 6184 |
 | `release/THIRD_PARTY_NOTICES.md` | 693 |
 | `release/VALIDATION_SUMMARY.md` | 1447 |
 | `scripts/README.md` | 312 |
 | `tests/README.md` | 297 |
-| `release/SHA256SUMS.txt` | (generated last; not hashed in itself) |
-
-Hashes of every file except `release/SHA256SUMS.txt` itself are in `release/SHA256SUMS.txt`.

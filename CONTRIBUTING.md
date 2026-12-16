@@ -13,3 +13,12 @@ Publication requires contributor and third-party clearance. This proposed policy
 3. Never commit secrets, credentials, restricted or unlicensed datasets, model weights, internal records or personal paths. Do not override `.gitignore` with forced adds.
 4. Integration packages (application, engines, Observatory, film) enter only with recorded identity, rights and clearance; see [docs/integration](docs/integration/NANDINI_INTEGRATION_REQUIREMENTS.md).
 5. Contribution attribution is recorded by the contributors themselves in the project documentation.
+
+## Pull request checklist
+1. Create a contributor branch (for example `yourname/topic`) from an up-to-date `main`.
+2. Make changes through a pull request; never push directly to `main`.
+3. Name the files you changed in the pull request description.
+4. Report the tests you ran, with exact commands and results, and say what you could not run.
+5. Do not self-accept work that needs independent verification; request a separate reviewer.
+6. If you use Claude Code, follow [CLAUDE.md](CLAUDE.md) and [AGENTS.md](AGENTS.md).
+

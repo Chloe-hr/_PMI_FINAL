@@ -128,7 +128,8 @@ Synthetic, concrete-only scenarios; hypothetical durations and costs; no enginee
 
 ## 17. Repository structure
 ```text
-README.md  AGENTS.md  CONTRIBUTING.md  RIGHTS.md  CITATION.cff
+README.md  AGENTS.md  CLAUDE.md  CONTRIBUTING.md  RIGHTS.md  CITATION.cff
+.claude/     reviewed Claude Code framework: subagents and pmi-* skills
 SPEC/        specifications, constitution, data contracts, acceptance criteria
 app/         integration point (empty): final frontend and backend
 pmi_core/    integration point (empty): computational engines
@@ -171,3 +172,14 @@ Cite using [CITATION.cff](CITATION.cff). This is an academic research project; c
 | Public-release clearance | Team | Pending | Written confirmation |
 
 Details: [release/INTEGRATION_STATUS.md](release/INTEGRATION_STATUS.md).
+
+## AI-assisted development framework
+
+Contributors may use Claude Code with the reviewed framework in this repository. It supports how the code is written; it is not part of the application and the application does not depend on it.
+
+- **Subagents** in [`.claude/agents/`](.claude/agents/): seven specialists (BIM and Speckle, construction planning, AI and decision science, data and backend, frontend, research, and an independent verifier), each limited to the files a contributor names.
+- **Repeatable PMI skills** in [`.claude/skills/`](.claude/skills/): fourteen `pmi-*` methodology guides (evidence rules, provenance, planning and cost conventions, commit and pull-request procedure). Most are **documentation-only** until the code they describe is integrated here.
+- **Spec-driven development guidance:** work starts from [`SPEC/`](SPEC/) and the rules in [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md), and states acceptance criteria before building.
+- **Independent-verification separation:** implementers do not accept their own work. The verifier agent reproduces evidence in a read-only role and does not approve engineering decisions.
+
+The agents do not prove that the application works. Application functionality is shown only by tests and the clean-clone check. See [docs/claude/CLAUDE_FRAMEWORK_AUDIT.md](docs/claude/CLAUDE_FRAMEWORK_AUDIT.md) for what was ported and what was left out.
