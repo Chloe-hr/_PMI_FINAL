@@ -20,8 +20,29 @@ secrets*
 .pypirc
 
 # Local and private settings
-.CLAUDE/
-.claude/
+# Claude Code: track only the reviewed framework (agents and pmi-* skills).
+# Everything else under .claude/ (settings, hooks, sessions, memory, caches,
+# permission and approval files) stays local. Do not ignore the whole directory.
+.claude/*
+!.claude/agents/
+.claude/agents/*
+!.claude/agents/*.md
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/pmi-*/
+.claude/skills/pmi-*/*
+!.claude/skills/pmi-*/SKILL.md
+!.claude/skills/pmi-*/scripts/
+.claude/skills/pmi-*/scripts/*
+!.claude/skills/pmi-*/scripts/*.py
+.claude/settings.local.json
+.claude/hooks/
+.claude/proposed/
+.claude/projects/
+.claude/sessions/
+.claude/memory/
+CLAUDE.local.md
+.mcp.json
 .codex/
 .vscode/
 .idea/
