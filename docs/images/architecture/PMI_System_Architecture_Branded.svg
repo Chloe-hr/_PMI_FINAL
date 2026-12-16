@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">PMI system architecture</title>
+  <desc id="desc">A branded architecture diagram showing design sources and IFC revisions flowing through revision comparison, parallel quantity, information and historical research paths, then decision support, recovery alternatives, human selection and a separate proposed programme.</desc>
+  <defs>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#173DC9"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#E43B2C"/>
+    </marker>
+    <style>
+      .title { font: 700 42px 'Segoe UI', Arial, sans-serif; fill: #17254A; }
+      .chapter { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #173DC9; letter-spacing: 1.5px; }
+      .brand { font: 700 22px 'Segoe UI', Arial, sans-serif; fill: #17254A; letter-spacing: .5px; }
+      .phase { font: 700 15px 'Segoe UI', Arial, sans-serif; fill: #56617F; letter-spacing: 1.6px; }
+      .box-title { font: 700 22px 'Segoe UI', Arial, sans-serif; fill: #17254A; }
+      .box-title-white { font: 700 22px 'Segoe UI', Arial, sans-serif; fill: #FFFFFF; }
+      .box-sub { font: 400 16px 'Segoe UI', Arial, sans-serif; fill: #56617F; }
+      .box-sub-white { font: 400 16px 'Segoe UI', Arial, sans-serif; fill: #FFFFFF; opacity: .9; }
+      .mini { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #17254A; }
+      .tag { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #56617F; letter-spacing: 1.1px; }
+      .legend { font: 400 14px 'Segoe UI', Arial, sans-serif; fill: #56617F; }
+      .footer { font: 400 14px 'Segoe UI', Arial, sans-serif; fill: #56617F; }
+      .arrow { fill: none; stroke: #173DC9; stroke-width: 3; marker-end: url(#arrow-blue); }
+      .arrow-red { fill: none; stroke: #E43B2C; stroke-width: 3; marker-end: url(#arrow-red); }
+      .research-line { fill: none; stroke: #8FA6EE; stroke-width: 3; stroke-dasharray: 9 8; marker-end: url(#arrow-blue); }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#F8F7F1"/>
+
+  <!-- Header -->
+  <text x="70" y="72" class="chapter">PMI / 09</text>
+  <text x="200" y="72" class="title">SYSTEM ARCHITECTURE</text>
+  <rect x="70" y="94" width="92" height="7" fill="#E43B2C"/>
+  <line x1="70" y1="126" x2="1850" y2="126" stroke="#B6C1DC" stroke-width="2"/>
+  <line x1="1608" y1="42" x2="1608" y2="101" stroke="#173DC9" stroke-width="2"/>
+  <text x="1632" y="57" class="brand">PROJECT</text>
+  <text x="1632" y="80" class="brand">MANAGEMENT</text>
+  <text x="1632" y="103" class="brand">INTELLIGENCE</text>
+
+  <!-- Phase labels -->
+  <text x="70" y="165" class="phase">01  DESIGN INFORMATION</text>
+  <text x="70" y="368" class="phase">02  PARALLEL IMPACT ASSESSMENT</text>
+  <text x="70" y="788" class="phase">03  HUMAN-GOVERNED DECISION</text>
+
+  <!-- Top flow -->
+  <rect x="250" y="190" width="390" height="116" fill="#FFFFFF" stroke="#173DC9" stroke-width="3"/>
+  <rect x="250" y="190" width="13" height="116" fill="#173DC9"/>
+  <text x="290" y="238" class="box-title">Rhino / Revit</text>
+  <text x="290" y="270" class="box-sub">design sources</text>
+
+  <path d="M640 248 H748" class="arrow"/>
+
+  <rect x="750" y="190" width="390" height="116" fill="#FFFFFF" stroke="#173DC9" stroke-width="3"/>
+  <rect x="750" y="190" width="13" height="116" fill="#173DC9"/>
+  <text x="790" y="238" class="box-title">IFC model revisions</text>
+  <text x="790" y="270" class="box-sub">baseline and revised states</text>
+
+  <path d="M1140 248 H1248" class="arrow"/>
+
+  <rect x="1250" y="190" width="420" height="116" fill="#173DC9"/>
+  <rect x="1250" y="190" width="420" height="10" fill="#E43B2C"/>
+  <text x="1292" y="238" class="box-title-white">Revision comparison</text>
+  <text x="1292" y="270" class="box-sub-white">detect and classify change</text>
+
+  <!-- Branching spine -->
+  <path d="M1460 306 V338 H407 V394" class="arrow"/>
+  <path d="M1460 338 H990 V394" class="arrow"/>
+  <path d="M1460 338 H1535 V394" class="research-line"/>
+
+  <!-- Construction lane -->
+  <rect x="70" y="400" width="675" height="326" fill="#FFFFFF" stroke="#B6C1DC" stroke-width="2"/>
+  <rect x="70" y="400" width="675" height="52" fill="#DBE5FF"/>
+  <rect x="70" y="400" width="9" height="52" fill="#173DC9"/>
+  <text x="98" y="433" class="box-title">Quantity + schedule pathway</text>
+
+  <rect x="98" y="490" width="132" height="148" fill="#FFFFFF" stroke="#173DC9" stroke-width="2"/>
+  <text x="164" y="543" text-anchor="middle" class="mini">Concrete</text>
+  <text x="164" y="568" text-anchor="middle" class="mini">quantities</text>
+
+  <path d="M230 564 H270" class="arrow"/>
+
+  <rect x="272" y="490" width="132" height="148" fill="#FFFFFF" stroke="#173DC9" stroke-width="2"/>
+  <text x="338" y="543" text-anchor="middle" class="mini">Declared</text>
+  <text x="338" y="568" text-anchor="middle" class="mini">assumptions</text>
+
+  <path d="M404 564 H444" class="arrow"/>
+
+  <rect x="446" y="490" width="132" height="148" fill="#FFFFFF" stroke="#173DC9" stroke-width="2"/>
+  <text x="512" y="530" text-anchor="middle" class="mini">Duration +</text>
+  <text x="512" y="555" text-anchor="middle" class="mini">hypothetical</text>
+  <text x="512" y="580" text-anchor="middle" class="mini">cost</text>
+
+  <path d="M578 564 H618" class="arrow"/>
+
+  <rect x="620" y="490" width="96" height="148" fill="#173DC9"/>
+  <text x="668" y="543" text-anchor="middle" class="box-title-white">CPM</text>
+  <text x="668" y="571" text-anchor="middle" class="box-sub-white">+ CP-SAT</text>
+  <text x="98" y="688" class="tag">DETERMINISTIC RULES + DECLARED ASSUMPTIONS</text>
+
+  <!-- Information lane -->
+  <rect x="785" y="400" width="410" height="326" fill="#FFFFFF" stroke="#B6C1DC" stroke-width="2"/>
+  <rect x="785" y="400" width="410" height="52" fill="#DBE5FF"/>
+  <rect x="785" y="400" width="9" height="52" fill="#173DC9"/>
+  <text x="813" y="433" class="box-title">Information pathway</text>
+  <rect x="836" y="492" width="308" height="146" fill="#FFFFFF" stroke="#173DC9" stroke-width="2"/>
+  <text x="990" y="550" text-anchor="middle" class="box-title">Information</text>
+  <text x="990" y="582" text-anchor="middle" class="box-title">requirements</text>
+  <text x="813" y="688" class="tag">REQUIRED INPUTS + DEPENDENCIES</text>
+
+  <!-- Research lane -->
+  <rect x="1235" y="400" width="615" height="326" fill="#F8F7F1" stroke="#8FA6EE" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <rect x="1235" y="400" width="615" height="52" fill="#DBE5FF" opacity=".55"/>
+  <text x="1263" y="433" class="box-title">Historical research pathway</text>
+  <rect x="1304" y="492" width="468" height="146" fill="#F8F7F1" stroke="#8FA6EE" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <text x="1538" y="550" text-anchor="middle" class="box-title">Historical ML + graph research</text>
+  <text x="1538" y="584" text-anchor="middle" class="box-sub">exploratory evidence; not deployed</text>
+  <rect x="1420" y="668" width="236" height="34" fill="#DBE5FF"/>
+  <text x="1538" y="690" text-anchor="middle" class="tag">RESEARCH EVIDENCE ONLY</text>
+
+  <!-- Convergence -->
+  <path d="M407 726 V760 H610 V818" class="arrow"/>
+  <path d="M990 726 V760 H610 V818" class="arrow"/>
+  <path d="M1538 726 V760 H610 V818" class="research-line"/>
+
+  <!-- Decision chain -->
+  <rect x="460" y="820" width="300" height="104" fill="#173DC9"/>
+  <text x="610" y="863" text-anchor="middle" class="box-title-white">Decision support</text>
+  <text x="610" y="892" text-anchor="middle" class="box-sub-white">consolidated assessment</text>
+
+  <path d="M760 872 H858" class="arrow"/>
+
+  <rect x="860" y="820" width="280" height="104" fill="#FFFFFF" stroke="#173DC9" stroke-width="3"/>
+  <text x="1000" y="863" text-anchor="middle" class="box-title">Recovery alternatives</text>
+  <text x="1000" y="892" text-anchor="middle" class="box-sub">options for review</text>
+
+  <path d="M1140 872 H1238" class="arrow-red"/>
+
+  <rect x="1240" y="820" width="280" height="104" fill="#FFFFFF" stroke="#E43B2C" stroke-width="3"/>
+  <rect x="1240" y="820" width="10" height="104" fill="#E43B2C"/>
+  <text x="1380" y="863" text-anchor="middle" class="box-title">Human selection</text>
+  <text x="1380" y="892" text-anchor="middle" class="box-sub">review + approval</text>
+
+  <path d="M1520 872 H1608" class="arrow-red"/>
+
+  <rect x="1610" y="820" width="240" height="104" fill="#E43B2C"/>
+  <text x="1730" y="852" text-anchor="middle" class="box-title-white">Separate</text>
+  <text x="1730" y="879" text-anchor="middle" class="box-title-white">proposed programme</text>
+
+  <!-- Legend and scope -->
+  <line x1="70" y1="972" x2="1850" y2="972" stroke="#B6C1DC" stroke-width="2"/>
+  <line x1="70" y1="1004" x2="118" y2="1004" stroke="#173DC9" stroke-width="3"/>
+  <text x="132" y="1009" class="legend">stated / deterministic relationship</text>
+  <line x1="398" y1="1004" x2="446" y2="1004" stroke="#8FA6EE" stroke-width="3" stroke-dasharray="9 7"/>
+  <text x="460" y="1009" class="legend">research evidence</text>
+  <rect x="650" y="993" width="20" height="20" fill="#E43B2C"/>
+  <text x="684" y="1009" class="legend">human decision / proposed action</text>
+  <text x="70" y="1048" class="footer">Scope note: intended architecture — not every connection executes live. Rhino, Revit and Speckle remain interoperability research context.</text>
+  <text x="1850" y="1048" text-anchor="end" class="footer">PMI · Project Management Intelligence</text>
+</svg>

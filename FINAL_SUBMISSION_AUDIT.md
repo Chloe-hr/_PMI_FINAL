@@ -169,3 +169,11 @@ Authorized by Ahmed Belahcen on 16 December 2026 for six named visual assets onl
 | `release/VALIDATION_SUMMARY.md` | 1447 |
 | `scripts/README.md` | 312 |
 | `tests/README.md` | 297 |
+
+## Architecture diagram update — 16 December 2026
+
+- Added docs/images/architecture/PMI_System_Architecture_Branded.svg.
+- Replaced the README Mermaid architecture chart with the reviewed PMI-branded SVG.
+- Preserved the architecture scope disclaimer.
+- Historical ML and graph work remain labelled as research evidence only.
+- No application code, datasets, model weights, predictions or restricted numerical results were added.
