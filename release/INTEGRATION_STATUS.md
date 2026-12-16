@@ -17,6 +17,6 @@ Last updated: 16 December 2026.
 - No tests were run for this repository build.
 - The research-positioning and computational-workflow images were supplied as PNG and converted to WebP without alteration of content. The Observatory poster image (`pmi-ai-observatory-poster.webp`) has not been supplied.
 - The operational status report (14 December 2026) is an internal document and is not included.
-- Public-release clearance from Chloe, Ahmed and Nandini is not yet on record. Until it is, treat this repository as a **private IAAC submission** even if its GitHub visibility is public; see [RIGHTS.md](../RIGHTS.md).
+- Public-release clearance from Chloe, Ahmed and Nandini is not yet on record. Public visibility is not a licence: no reuse right is granted, see [RIGHTS.md](../RIGHTS.md).
 
 Requirements: [Nandini](../docs/integration/NANDINI_INTEGRATION_REQUIREMENTS.md), [Ahmed](../docs/integration/AHMED_INTEGRATION_REQUIREMENTS.md).

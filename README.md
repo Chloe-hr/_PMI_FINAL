@@ -8,6 +8,8 @@ IAAC · Master in AI for Architecture and the Built Environment · MaAI01 Operab
 
 </div>
 
+> **PMI is an active collaborative repository.** Work is shared by fork and pull request to the IAAC repository, and the integrations listed under [Integration status](#21-integration-status) are still being contributed. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 <p align="center">
   <img src="docs/images/pmi-research-positioning.webp" alt="PMI research positioning across four construction lifecycle stages, with Stage 02, Procurement and Off-Site Manufacturing, as the primary research focus" width="100%">
 </p>

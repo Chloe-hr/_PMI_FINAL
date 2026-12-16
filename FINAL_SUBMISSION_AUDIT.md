@@ -1,9 +1,9 @@
 # Final submission audit
 
-Build date: 16 December 2026. Repository: local build of `PMI_FINAL_GITHUB_SUBMISSION`, remote `origin` = `https://github.com/iaac-maai/_PMI_FINAL.git`. **Nothing has been pushed.**
+Build date: 16 December 2026. Repository: `PMI_FINAL_GITHUB_SUBMISSION`, prepared for sharing by fork and pull request to the IAAC repository `https://github.com/iaac-maai/_PMI_FINAL`.
 
 ## Verdict
-Repository foundation is clean and passes hygiene checks. It is **documentation only**: the integrated application, engines, tests, Observatory, project film and public-release clearance are all still outstanding. The repository is therefore marked **PRIVATE IAAC SUBMISSION ONLY** until written clearance from Chloe, Ahmed and Nandini exists.
+Repository foundation is clean and passes hygiene checks. It is **documentation only**: the integrated application, engines, tests, Observatory, project film and public-release clearance are all still outstanding. Written public-release clearance from Chloe, Ahmed and Nandini is **not recorded in this repository**; publication is at the repository owner's direction. No reuse licence is granted (see `RIGHTS.md`).
 
 ## Release identity
 No release identity exists in this repository. RC6, RC7 and RC8 statements in `release/` are team-reported (14 December 2026) and are not verified here. No application version, engine hash list or archive hash has been delivered.
@@ -18,14 +18,14 @@ No tests are included and **none were run**. No clean installation or user walkt
 | Personal absolute-path scan (Windows, macOS, Linux user directories, cloud-sync folders) | No matches after one removal (see below) |
 | Files over 10 MB | None |
 | Files over 25 MB | None |
-| README links | 23 links, 22 relative, all targets exist: True |
+| README links | 25 links, 23 relative, all targets exist: True |
 | README images | 2 images, all exist: True |
 | Markdown link check, all `.md` files | 0 broken (7 links to source-archive paths converted to plain text) |
 | Restricted data, weights, archives, videos, presentations, IFC, CSV, JSON, DOCX | None present |
 | Unverified-functionality claim check | No "operable", "passes" or "deployed ML" claim; README states no application is included |
 | Allowlist comparison | Every staged file is in the file table below; no ignored file is hiding |
 
-Edits made to copied documents: one personal local path replaced by a generic statement (`docs/05_FINAL_PRESENTATION/EVIDENCE_INDEX_10_SLIDES.md`); `AGENTS.md` received a reader note; release notes, validation summary and known limitations received short appended sections; broken archive links converted to plain text.
+Edits made to copied documents: one personal local path replaced by a generic statement (`docs/05_FINAL_PRESENTATION/EVIDENCE_INDEX_10_SLIDES.md`); `AGENTS.md` received a reader note; release notes, validation summary and known limitations received short appended sections; broken archive links converted to plain text; `README.md` and `CONTRIBUTING.md` updated for the collaborative fork-and-pull-request workflow. Internal handover discovery notes are not part of this repository.
 
 ## Permissions status
 | Item | Status |
@@ -57,8 +57,9 @@ Private hooks and settings, proposed-agent folders, internal provenance and expo
 | `.gitignore` | 1370 |
 | `AGENTS.md` | 2066 |
 | `CITATION.cff` | 927 |
-| `CONTRIBUTING.md` | 765 |
-| `README.md` | 12216 |
+| `CONTRIBUTING.md` | 1522 |
+| `FINAL_SUBMISSION_AUDIT.md` | 7266 |
+| `README.md` | 12478 |
 | `RIGHTS.md` | 1184 |
 | `SPEC/ACCEPTANCE CRITERIA/ACCEPTANCE_CRITERIA.md` | 9610 |
 | `SPEC/CONSTITUTION/mission.md` | 3413 |
@@ -104,7 +105,7 @@ Private hooks and settings, proposed-agent folders, internal provenance and expo
 | `docs/media/README.md` | 1053 |
 | `examples/multistorey/README.md` | 1591 |
 | `pmi_core/README.md` | 324 |
-| `release/INTEGRATION_STATUS.md` | 1597 |
+| `release/INTEGRATION_STATUS.md` | 1551 |
 | `release/KNOWN_LIMITATIONS.md` | 1130 |
 | `release/RELEASE_NOTES.md` | 970 |
 | `release/THIRD_PARTY_NOTICES.md` | 693 |
