@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below. No reuse licence has been granted; see RIGHTS.md."
+title: "PMI: Project Management Intelligence"
+abstract: >-
+  Academic research project investigating how architectural IFC model
+  revisions can be turned into traceable project-management decision support
+  (quantities, information requirements, time and hypothetical cost, recovery
+  options) with human decisions. Final application integration and
+  clean-clone verification are in progress.
+type: software
+authors:
+  # Name order for the third author is to be confirmed by the contributor.
+  - family-names: Hraibeh
+    given-names: Chloe
+  - family-names: Belahcen
+    given-names: Ahmed
+  - family-names: Rathod
+    given-names: Nandini Sunil
+repository-code: "https://github.com/iaac-maai/_PMI_FINAL"
+keywords:
+  - construction
+  - BIM
+  - IFC
+  - project management
+  - decision support

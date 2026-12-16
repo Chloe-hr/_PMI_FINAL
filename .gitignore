@@ -1,0 +1,119 @@
+# PMI public repository: strict ignore list.
+# Anything below that must be published needs a deliberate, reviewed decision.
+# Never use `git add -f` to override this file.
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+credentials*
+secrets*
+*token*
+.netrc
+.npmrc
+.pypirc
+
+# Local and private settings
+.CLAUDE/
+.claude/
+.codex/
+.vscode/
+.idea/
+settings.local.json
+git-hooks/
+*.local.*
+
+# Environments and dependencies
+.venv/
+venv/
+env/
+node_modules/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Caches, logs, temporary and build output
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+*~
+*.swp
+
+# Archives and backups
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+
+# Model weights and learned artefacts (need written clearance)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.npz
+*.npy
+weights/
+checkpoints/
+models/
+
+# Raw, restricted or unresolved data and internal records
+data/
+**/raw/
+**/restricted/
+**/internal/
+**/provenance/internal/
+outputs/
+output_dumps/
+*.ifc
+*.ifczip
+*.3dm
+*.rvt
+*.dwg
+*.dwl
+*.dwl2
+
+# Old presentation material and videos (large, uncleared)
+earlier_drafts/
+*.pptx
+*.ppt
+*.key
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/

@@ -1,2 +1,173 @@
-# _PMI_FINAL
-Project Management Intelligence — an IFC-based decision-support system for assessing the time, cost and information consequences of architectural revisions.
+<div align="center">
+
+# PMI — Project Management Intelligence
+
+**Turning architectural model revisions into traceable, human-governed project-management decisions.**
+
+IAAC · Master in AI for Architecture and the Built Environment · MaAI01 Operable Futures · 2026–2027
+
+</div>
+
+> **PMI is an active collaborative repository.** Work is shared by fork and pull request to the IAAC repository, and the integrations listed under [Integration status](#21-integration-status) are still being contributed. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+<p align="center">
+  <img src="docs/images/pmi-research-positioning.webp" alt="PMI research positioning across four construction lifecycle stages, with Stage 02, Procurement and Off-Site Manufacturing, as the primary research focus" width="100%">
+</p>
+
+> **Repository restructuring is complete. Final application integration and clean-clone verification are in progress.**
+> This repository currently holds documentation, specifications and integration contracts. It contains no runnable application yet. See [Integration status](#21-integration-status).
+
+## 2. Research context and lifecycle position
+PMI began in **Stage 02, Procurement and Off-Site Manufacturing**, with upstream design information and downstream site execution as connected contexts. It does not track suppliers or factory production. Operation and end-of-life are outside the current scope.
+
+## 3. Problem
+Architectural revisions travel through disconnected models, drawings, spreadsheets, schedules and messages. A changed element can alter quantities, information obligations, durations, procurement and completion, but these consequences are rarely assessed together. The difficulty is not detecting a change; it is tracing that change to the decisions needed to manage it.
+
+## 4. Target users
+Project managers, architects, BIM coordinators, construction planners, quantity surveyors and information managers. PMI supports professional judgement. It does not replace contractual authority, structural engineering, approved construction methods or commercial estimates.
+
+## 5. What PMI does
+- Compares two IFC model revisions at element level.
+- Translates supported changes into concrete quantities.
+- Links changes to potential information requirements (RIBA Stages 3 to 5).
+- Computes time and **hypothetical** direct-cost consequences from declared assumptions.
+- Compares recovery alternatives under explicit constraints.
+- Lets a person choose, producing a **separate proposed programme** while baseline and revised programmes are preserved.
+
+## 6. Computational workflow
+<p align="center">
+  <img src="docs/images/pmi-computational-workflow.webp" alt="Four panels: the fragmented workflow; the PMI computational workflow from baseline and revised IFC to a separate proposed programme; the evolution of the AI methodology; the human decision-making loop" width="100%">
+</p>
+
+The methodology moved from an AI-first ambition (predict duration and cost) to a **hybrid**: statistical learning investigated where evidence supports it, deterministic computation where physical quantities and explicit constraints govern, and human judgement for the final decision. Details: [methodology](docs/02_TECHNICAL_DOCUMENTATION/METHODOLOGY.md) and [pipeline evolution](docs/02_TECHNICAL_DOCUMENTATION/PIPELINE_EVOLUTION.md).
+
+### Project film
+A cleaned project-film export is **awaiting integration**. No video is stored in this repository. See [docs/media](docs/media/README.md) for the status and the scope note that will accompany it.
+
+## 7. The six intelligence areas
+| Area | Role | Reported state |
+|---|---|---|
+| Model Intelligence | IFC revision comparison | Controlled prototype |
+| Construction Intelligence | Concrete quantities and activities | Controlled prototype |
+| Information Intelligence | RIBA-linked potential requirements | Developer-tested rules |
+| Predictive Intelligence | Duration and graph research | Research; awaiting integration |
+| Decision Intelligence | Recovery alternatives and human choice | Controlled prototype |
+| Project Management | Programmes and decision record | Controlled prototype |
+
+Environmental assessment is a separate research workstream, not an integrated seventh module. See [intelligence modules](docs/02_TECHNICAL_DOCUMENTATION/INTELLIGENCE_MODULES.md).
+
+## 8. Where is AI in PMI?
+| Category | What belongs here | What may and may not be claimed |
+|---|---|---|
+| **Learned intelligence** | **Duration V1 MLP**, only if its authorised package is later supplied | Frozen model; synthetic inputs only; unit and application limitations apply. **Not supplied here, so nothing is claimed as running.** |
+| **Recorded historical research** | Cambridge GraphSAGE; Ridge regression; other historical experiments | Retrospective evidence, including negative findings. **No live-inference claim.** |
+| **Not included unless independently verified** | SYN-03 results; unapproved model weights; generalised duration or cost prediction | **Excluded.** The supplied material contains none of these. |
+| **Deterministic computation** | IFC parsing; geometry and quantity extraction; revision comparison; rule-based activities; CPM; declared-cost calculations; CP-SAT optimisation | Explicit, inspectable methods. **Not machine learning.** |
+| **Human intelligence** | Validating assumptions; selecting constraints; interpreting outputs; evaluating recovery options; choosing the final action | PMI proposes; a person decides. |
+
+No operational machine learning is established in the accepted application scope.
+
+## 9. Architecture overview
+```mermaid
+flowchart TD
+  A[Rhino / Revit design sources] --> B[IFC model revisions]
+  B --> C[Revision comparison]
+  C --> D[Concrete quantities]
+  C --> E[Information requirements]
+  D --> F[Declared assumptions]
+  F --> G[Duration and hypothetical cost]
+  G --> H[CPM and CP-SAT]
+  E --> I[Decision support]
+  H --> I
+  I --> J[Recovery alternatives]
+  J --> K[Human selection]
+  K --> L[Separate proposed programme]
+  M[Historical ML and graph research] -. research evidence only .-> I
+```
+This is the intended architecture, not a claim that every connection executes live. Rhino, Revit and Speckle are interoperability research context. See [architecture](docs/02_TECHNICAL_DOCUMENTATION/ARCHITECTURE.md).
+
+## 10. Current implementation status
+| Item | Status |
+|---|---|
+| Documentation, specifications, integration contracts | In this repository |
+| Integrated application, engines, tests | **Not yet included** |
+| RC6 (imported computed programmes) | Reported independently accepted within eligible scope (team-reported; not re-verified here) |
+| RC7 (live IFC-to-Gantt) | Not accepted; integration in progress |
+| Operational machine learning | Not established |
+
+## 11. Demonstration scenarios
+A controlled, synthetic **Multistorey** example compares two revisions against a common V1 baseline: V1 to V2 (structural modifications) and V1 to V3 (an additional floor). See [Multistorey example](examples/multistorey/README.md) and the [demo guide](docs/03_OPERABLE_PROTOTYPE/DEMO_GUIDE.md).
+
+## 12. Results (team-reported, controlled, not re-run here)
+These are team-reported figures from the controlled Multistorey scenarios. They are demonstration results, not physical validation, and not approved construction programmes. Concrete only; reinforcement and formwork are excluded; costs are hypothetical.
+
+| Metric | V1 to V2 | V1 to V3 |
+|---|---|---|
+| Concrete increase | 10.580 m³ (+5.2%) | 61.154 m³ (+30.1%) |
+| Aggregate working-time increase | 90 min | 975 min |
+| Hypothetical direct-cost increase | €1,849.96 | €11,515.58 |
+| Completion, baseline to revised | 11 Mar 2027 to 11 Mar 2027 | 11 Mar 2027 to 16 Mar 2027 |
+| Linked information findings | 330 | 390 |
+
+Baseline: about 202.902 m³ concrete, 3,165 min aggregate working time, €37,646.45 hypothetical direct cost. Recovery cost is **not established**, so no option is called cost-optimal. Aggregate working time is not the same as elapsed completion. Source: [project overview](docs/PROJECT_OVERVIEW.md).
+
+## 13. AI versus non-AI baseline
+Historical duration research compared a small multilayer perceptron with Ridge regression and a mean baseline. Under the reported grouped evaluation, Ridge was ahead of the MLP on mean MAE and RMSE; this does not establish general superiority, and the data limitations prevent a defensible claim of generalisable live prediction. For these reasons the prototype uses explicit rules, CPM, CP-SAT and human decisions. No numerical tables are reproduced here; see [AI and non-AI methods](docs/02_TECHNICAL_DOCUMENTATION/AI_AND_NON_AI_METHODS.md).
+
+## 14. Installation status
+**No installation or launch commands are given.** There is no delivered application in this repository to take them from. They will be added only after a verified application is integrated. See the [installation notes](docs/03_OPERABLE_PROTOTYPE/INSTALLATION.md).
+
+## 15. Testing and verification status
+- No tests are included and **none were run** for this repository build.
+- Historical reports (for example 37 repository tests for Information Intelligence, 38 for Graph R2) belong to different scopes and must not be summed. See the [validation summary](release/VALIDATION_SUMMARY.md).
+- Clean-clone execution and independent verification of the integrated release are pending.
+- Claim levels are kept apart: developer-tested, independently verified, demonstrated, historical.
+
+## 16. Known limitations
+Synthetic, concrete-only scenarios; hypothetical durations and costs; no engineering approval; no validation on a built project; no supplier or factory tracking; recovery cost not established. Full list: [KNOWN_LIMITATIONS](release/KNOWN_LIMITATIONS.md).
+
+## 17. Repository structure
+```text
+README.md  AGENTS.md  CONTRIBUTING.md  RIGHTS.md  CITATION.cff
+SPEC/        specifications, constitution, data contracts, acceptance criteria
+app/         integration point (empty): final frontend and backend
+pmi_core/    integration point (empty): computational engines
+scripts/     integration point (empty): install and launch scripts
+tests/       integration point (empty): tests
+examples/    Multistorey example documentation
+docs/        academic deliverables, images, media status, integration requirements
+release/     release notes, validation, limitations, notices, integration status
+```
+
+## 18. Academic deliverables
+| Deliverable | Location |
+|---|---|
+| Problem and data brief | [docs/01_PROBLEM_AND_DATA_BRIEF](docs/01_PROBLEM_AND_DATA_BRIEF/PROBLEM_AND_DATA_BRIEF.md) |
+| Technical documentation | [docs/02_TECHNICAL_DOCUMENTATION](docs/02_TECHNICAL_DOCUMENTATION/README.md) |
+| Operable prototype | [docs/03_OPERABLE_PROTOTYPE](docs/03_OPERABLE_PROTOTYPE/README.md) (application pending) |
+| Lean Canvas | [docs/04_LEAN_CANVAS](docs/04_LEAN_CANVAS/README.md) |
+| Final presentation | [docs/05_FINAL_PRESENTATION](docs/05_FINAL_PRESENTATION/README.md) |
+| IAAC blog post (draft) | [docs/BLOG_POST](docs/BLOG_POST/BLOG_POST_DRAFT.md) |
+
+## 19. Team and contributions
+Project leads and authors: **Chloe Hraibeh**, **Ahmed Belahcen** and **Nandini Sunil Rathod**.
+
+| Contributor | Area (proposed; each contributor to confirm) |
+|---|---|
+| Chloe Hraibeh | Problem framing, academic documentation, repository, presentation |
+| Ahmed Belahcen | Predictive research, Intelligence Observatory, project film |
+| Nandini Sunil Rathod | Integrated application, engines, runtime, Decision Intelligence integration |
+
+## 20. Citation and rights
+Cite using [CITATION.cff](CITATION.cff). This is an academic research project; copyright belongs to the contributors and **no reuse licence is granted yet**. Third-party data and models keep their original terms, and public visibility is not a grant of reuse. See [RIGHTS.md](RIGHTS.md) and [third-party notices](release/THIRD_PARTY_NOTICES.md).
+
+## 21. Integration status
+| Component | Owner | Current status | Required evidence |
+|---|---|---|---|
+| Repository and academic documentation | Chloe | In progress | Final audit |
+| Integrated application | Nandini | Awaiting authoritative package | Clean-clone verification |
+| Intelligence Observatory | Ahmed | Awaiting authoritative package | Build, identity and rights |
+| Project film | Ahmed | Raw recording available | Clean 16:9 export |
+| Public-release clearance | Team | Pending | Written confirmation |
+
+Details: [release/INTEGRATION_STATUS.md](release/INTEGRATION_STATUS.md).
