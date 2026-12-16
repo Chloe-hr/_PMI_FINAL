@@ -68,22 +68,8 @@ Environmental assessment is a separate research workstream, not an integrated se
 No operational machine learning is established in the accepted application scope.
 
 ## 9. Architecture overview
-```mermaid
-flowchart TD
-  A[Rhino / Revit design sources] --> B[IFC model revisions]
-  B --> C[Revision comparison]
-  C --> D[Concrete quantities]
-  C --> E[Information requirements]
-  D --> F[Declared assumptions]
-  F --> G[Duration and hypothetical cost]
-  G --> H[CPM and CP-SAT]
-  E --> I[Decision support]
-  H --> I
-  I --> J[Recovery alternatives]
-  J --> K[Human selection]
-  K --> L[Separate proposed programme]
-  M[Historical ML and graph research] -. research evidence only .-> I
-```
+![PMI system architecture](docs/images/architecture/PMI_System_Architecture_Branded.svg)
+
 This is the intended architecture, not a claim that every connection executes live. Rhino, Revit and Speckle are interoperability research context. See [architecture](docs/02_TECHNICAL_DOCUMENTATION/ARCHITECTURE.md).
 
 ## 10. Current implementation status

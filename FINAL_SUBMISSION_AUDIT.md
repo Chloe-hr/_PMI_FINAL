@@ -62,6 +62,10 @@ Curated from the original PMI archive's `.CLAUDE` folder; full classification in
 | Checks | secret scan: no matches; personal-path scan: no matches; no reference to the old private branch or to a missing manifest outside the audit table; Markdown link check: 0 broken; every skill directory has a `SKILL.md` |
 | Tests | No application tests exist or were run. The framework is documentation and agent definitions only |
 
+## Architecture diagram (added on branch `chloe/architecture-diagram`)
+`docs/images/architecture/PMI_System_Architecture_Branded.svg` (9,717 bytes, supplied by the team) replaces the Mermaid diagram in README section 9. The SVG contains no script, external link or embedded image. The diagram carries the scope note that it is intended architecture and not every connection executes live; the historical ML and graph research path is shown dashed as research evidence only. The README link check reports 0 broken.
+
+
 ## Included files
 | File | Bytes |
 |---|---|
@@ -93,8 +97,8 @@ Curated from the original PMI archive's `.CLAUDE` folder; full classification in
 | `CITATION.cff` | 927 |
 | `CLAUDE.md` | 1637 |
 | `CONTRIBUTING.md` | 2045 |
-| `FINAL_SUBMISSION_AUDIT.md` | 7469 |
-| `README.md` | 13968 |
+| `FINAL_SUBMISSION_AUDIT.md` | 9986 |
+| `README.md` | 13564 |
 | `RIGHTS.md` | 1184 |
 | `SPEC/ACCEPTANCE CRITERIA/ACCEPTANCE_CRITERIA.md` | 9610 |
 | `SPEC/CONSTITUTION/mission.md` | 3413 |
@@ -134,6 +138,7 @@ Curated from the original PMI archive's `.CLAUDE` folder; full classification in
 | `docs/PROJECT_OVERVIEW.md` | 20303 |
 | `docs/README.md` | 1582 |
 | `docs/claude/CLAUDE_FRAMEWORK_AUDIT.md` | 14306 |
+| `docs/images/architecture/PMI_System_Architecture_Branded.svg` | 9717 |
 | `docs/images/pmi-computational-workflow.webp` | 214156 |
 | `docs/images/pmi-research-positioning.webp` | 183060 |
 | `docs/integration/AHMED_INTEGRATION_REQUIREMENTS.md` | 2587 |
@@ -144,7 +149,7 @@ Curated from the original PMI archive's `.CLAUDE` folder; full classification in
 | `release/INTEGRATION_STATUS.md` | 1551 |
 | `release/KNOWN_LIMITATIONS.md` | 1130 |
 | `release/RELEASE_NOTES.md` | 970 |
-| `release/SHA256SUMS.txt` | 6184 |
+| `release/SHA256SUMS.txt` | 8717 |
 | `release/THIRD_PARTY_NOTICES.md` | 693 |
 | `release/VALIDATION_SUMMARY.md` | 1447 |
 | `scripts/README.md` | 312 |
