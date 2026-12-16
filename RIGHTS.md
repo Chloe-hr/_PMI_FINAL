@@ -9,3 +9,11 @@ PMI (Project Management Intelligence) is an **academic research project** carrie
 - **Not included by design:** restricted or unlicensed datasets, model weights, internal incident records and private development settings.
 
 Questions about permissions: contact the contributors through IAAC.
+
+## Contributor authorization: Intelligence Observatory visuals
+
+- **Contributor:** Ahmed Belahcen
+- **Work:** PMI Intelligence Observatory visual assets
+- **Authorization date:** 16 December 2026
+- **Permitted scope:** public display in this repository of six named visuals only: the Observatory poster, the 17-view Submission Edition contact sheet, and Submission Edition screenshots 1.0, 4.1, 6.0 and 7.0 (see [docs/observatory/GALLERY.md](docs/observatory/GALLERY.md)).
+- **Not covered by this authorization:** the Observatory video, source code, the complete Jury Edition, trained models, weights, datasets, predictions, Cambridge numerical results and other restricted research artifacts. None of these is published here.
